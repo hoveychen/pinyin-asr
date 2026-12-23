@@ -1,0 +1,83 @@
+{
+ "step": 60000,
+ "cv_new": {
+  "ser": 19.28,
+  "ci": [
+   18.48,
+   20.13
+  ],
+  "n": 2593,
+  "syl": 46886,
+  "spk": 1566,
+  "sent_ok": 11.8,
+  "types": {
+   "替": 16.89,
+   "漏": 1.77,
+   "多": 0.62
+  },
+  "top": [
+   "漏:yi> 50",
+   "替:xing>xin 48",
+   "替:sheng>shen 47",
+   "替:de>le 47",
+   "替:jin>jing 46",
+   "漏:de> 43",
+   "替:si>shi 40",
+   "替:jing>jin 39",
+   "替:yuan>ren 35",
+   "替:shi>si 35",
+   "替:min>ming 34",
+   "漏:yu> 31",
+   "替:ji>qi 31",
+   "漏:shi> 29",
+   "替:ming>min 29",
+   "漏:li> 26",
+   "替:zheng>zhen 25",
+   "替:xi>qi 25",
+   "替:zhi>zi 25",
+   "替:ying>yin 24"
+  ],
+  "by": {},
+  "sec": 3
+ },
+ "cv_short": {
+  "ser": 27.76,
+  "ci": [
+   26.47,
+   29.01
+  ],
+  "n": 1737,
+  "syl": 9162,
+  "spk": 1307,
+  "sent_ok": 26.3,
+  "types": {
+   "漏": 1.55,
+   "替": 24.22,
+   "多": 1.99
+  },
+  "top": [
+   "替:sheng>shen 18",
+   "替:mu>mou 13",
+   "替:jing>jin 13",
+   "替:lei>le 13",
+   "替:zu>jiu 13",
+   "替:jin>jing 13",
+   "替:xi>qi 13",
+   "多:>yi 11",
+   "替:ren>yuan 11",
+   "替:shu>chu 10",
+   "替:zi>zhi 9",
+   "替:yuan>ren 9",
+   "替:si>shi 9",
+   "替:zu>zhu 9",
+   "漏:fu> 8",
+   "替:zong>zhong 8",
+   "替:mu>wu 8",
+   "漏:a> 8",
+   "替:nian>lian 8",
+   "多:>wu 8"
+  ],
+  "by": {},
+  "sec": 1
+ }
+}

@@ -1,0 +1,10 @@
+torch
+torchaudio
+numpy
+scipy
+soundfile
+pypinyin
+cn2an
+cmudict
+g2p_en
+# 合成与质检另需 omnivoice、qwen_asr，建议各用独立环境

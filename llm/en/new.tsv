@@ -1,0 +1,70 @@
+打开netflix	open_app|netflix
+打开instagram	open_app|instagram
+帮我开一下facebook	open_app|facebook
+打开twitter	open_app|twitter
+启动zoom	open_app|zoom
+打开slack	open_app|slack
+把discord打开	open_app|discord
+打开notion	open_app|notion
+打开gmail	open_app|gmail
+帮我打开outlook	open_app|outlook
+打开telegram	open_app|telegram
+关掉whatsapp	close_app|whatsapp
+关闭safari	close_app|safari
+打开firefox	open_app|firefox
+把steam关了	close_app|steam
+打开uber	open_app|uber
+打开figma	open_app|figma
+启动docker	open_app|docker
+打开skype	open_app|skype
+关闭onenote	close_app|onenote
+打开amazon	open_app|amazon
+打开pinterest	open_app|pinterest
+打开evernote	open_app|evernote
+退出paypal	close_app|paypal
+打开linkedin	open_app|linkedin
+给david打电话	call|david
+打电话给michael	call|michael
+给emily打个电话	call|emily
+给jessica发消息说我晚点到	message|jessica|我晚点到
+给andrew打电话	call|andrew
+告诉sophia我到家了	message|sophia|我到家了
+给daniel打电话	call|daniel
+呼叫peter	call|peter
+给grace发消息说明天见	message|grace|明天见
+给eric打电话	call|eric
+给vivian打电话	call|vivian
+打给steven	call|steven
+播放adele的歌	music|adele|
+放一首coldplay的歌	music|coldplay|
+我想听beyonce的歌	music|beyonce|
+来一首eminem的歌	music|eminem|
+播放justin bieber的歌	music|justin bieber|
+放lady gaga的歌	music|lady gaga|
+播放yesterday	music||yesterday
+放一首shape of you	music||shape of you
+我想听let it go	music||let it go
+播放my heart will go on	music||my heart will go on
+放一首despacito	music||despacito
+播放bad guy	music||bad guy
+来一首someone like you	music||someone like you
+播放hotel california	music||hotel california
+放一首jingle bells	music||jingle bells
+elephant是什么意思	translate|elephant
+beautiful用中文怎么说	translate|beautiful
+refrigerator是什么意思	translate|refrigerator
+environment用中文怎么说	translate|environment
+umbrella是什么意思	translate|umbrella
+strawberry怎么翻译	translate|strawberry
+schedule是什么意思	translate|schedule
+library用中文怎么说	translate|library
+necessary是什么意思	translate|necessary
+opportunity是什么意思	translate|opportunity
+knowledge怎么翻译	translate|knowledge
+chocolate是什么意思	translate|chocolate
+butterfly用中文怎么说	translate|butterfly
+vegetable是什么意思	translate|vegetable
+restaurant怎么翻译	translate|restaurant
+temperature是什么意思	translate|temperature
+hospital用中文怎么说	translate|hospital
+dangerous是什么意思	translate|dangerous

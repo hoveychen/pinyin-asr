@@ -1,0 +1,75 @@
+short	打开客厅的灯	light|客厅|开
+short	关灯	light||关
+short	把卧室灯关了	light|卧室|关
+short	厨房灯打开	light|厨房|开
+short	不要	deny
+short	不用了	deny
+short	好的	confirm
+short	对	confirm
+short	可以	confirm
+short	不对	deny
+short	停	stop
+short	停下来	stop
+short	别放了	stop
+short	取消	cancel
+short	取消闹钟	cancel_alarm
+short	声音大一点	volume|大
+short	小声点	volume|小
+short	太吵了小点声	volume|小
+short	音量调到三十	volume|30
+short	定个十分钟的倒计时	timer|10
+short	倒计时四分钟	timer|4
+short	四十分钟后提醒我	timer|40
+short	十四分钟倒计时	timer|14
+short	明天早上七点叫我	alarm|7:00
+short	定一个六点半的闹钟	alarm|6:30
+short	空调调到二十六度	ac|26
+short	空调开到十六度	ac|16
+short	下一首	next
+short	上一首	prev
+short	再说一遍	repeat
+short	今天天气怎么样	weather||今天
+short	明天会下雨吗	weather||明天
+entity	给张伟打电话	call|张伟
+entity	打电话给陈思琪	call|陈思琪
+entity	给妈妈打个电话	call|妈妈
+entity	呼叫李志强	call|李志强
+entity	给刘宁打电话	call|刘宁
+entity	给外婆打电话	call|外婆
+entity	给王老师发消息说我晚点到	message|王老师|我晚点到
+entity	告诉爸爸我今晚不回家吃饭	message|爸爸|我今晚不回家吃饭
+entity	给林晓峰发消息说会议改到三点	message|林晓峰|会议改到三点
+entity	导航去虹桥火车站	navigate|虹桥火车站
+entity	导航到西湖	navigate|西湖
+entity	带我去南京西路	navigate|南京西路
+entity	去浦东机场怎么走	navigate|浦东机场
+entity	导航到中关村	navigate|中关村
+entity	苏州明天天气怎么样	weather|苏州|明天
+entity	兰州今天冷不冷	weather|兰州|今天
+entity	南宁后天下雨吗	weather|南宁|后天
+entity	播放周杰伦的稻香	music|周杰伦|稻香
+entity	放一首陈奕迅的十年	music|陈奕迅|十年
+entity	我想听邓紫棋的泡沫	music|邓紫棋|泡沫
+entity	来一首小星星	music||小星星
+entity	放王菲的歌	music|王菲|
+entity	播放孤勇者	music||孤勇者
+mixed	打开wifi	setting|wifi|开	wai fai
+mixed	把wifi关了	setting|wifi|关	wai fai
+mixed	帮我打开微信app	open_app|微信	ai pu
+mixed	打开chrome	open_app|chrome	ke luo mu
+mixed	把excel打开	open_app|excel	yi ke sai er
+mixed	打开photoshop	open_app|photoshop	fou tou xia pu
+mixed	关闭word	close_app|word	wo de
+mixed	打开youtube	open_app|youtube	you tiu bu
+mixed	打开tiktok	open_app|tiktok	ti ke tou ke
+mixed	开一下bluetooth	setting|蓝牙|开	bu lu tu si
+mixed	apple用中文怎么说	translate|apple	ai pou
+mixed	banana是什么意思	translate|banana	bu na na
+mixed	播放taylor的歌	music|taylor|	tei le
+mixed	给jack打电话	call|jack	jie ke
+mixed	给lisa发消息说我到了	message|lisa|我到了	li sa
+mixed	给kevin打电话	call|kevin	kai wen
+mixed	发一封email给tony	message|tony|	yi mei er|tou ni
+mixed	打开github	open_app|github	gei te ha bu
+mixed	把ppt打开	open_app|ppt	pi pi ti
+mixed	放一首happy birthday	music||happy birthday	hai pi|bo si dei
