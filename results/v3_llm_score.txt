@@ -1,0 +1,109 @@
+en2 claude-haiku-5-5 ph:en_ph n=560 正确 71.2 [66-76] 做错动作 22.9 没听懂 5.9 {'学过的词': '75.4 (n=280)', '没学过的词': '67.1 (n=280)'}
+en2 claude-haiku-5-5 py:cv1 n=560 正确 13.8 [9-19] 做错动作 54.6 没听懂 31.6 {'学过的词': '15.7 (n=280)', '没学过的词': '11.8 (n=280)'}
+en2 claude-haiku-5-5 sp:en_sp n=560 正确 72.3 [66-78] 做错动作 25.5 没听懂 2.1 {'学过的词': '76.8 (n=280)', '没学过的词': '67.9 (n=280)'}
+en2 claude-sonnet-5-6 ph:en_ph n=560 正确 91.2 [88-94] 做错动作 7.9 没听懂 0.9 {'学过的词': '93.9 (n=280)', '没学过的词': '88.6 (n=280)'}
+en2 claude-sonnet-5-6 py:cv1 n=560 正确 53.8 [48-60] 做错动作 41.4 没听懂 4.8 {'学过的词': '56.8 (n=280)', '没学过的词': '50.7 (n=280)'}
+en2 claude-sonnet-5-6 sp:en_sp n=560 正确 88.6 [85-92] 做错动作 10.9 没听懂 0.5 {'学过的词': '91.1 (n=280)', '没学过的词': '86.1 (n=280)'}
+en2_noisy claude-haiku-5-5 ph:en_ph n=560 正确 59.1 [54-65] 做错动作 30.4 没听懂 10.5 {'学过的词': '62.9 (n=280)', '没学过的词': '55.4 (n=280)'}
+en2_noisy claude-haiku-5-5 py:cv1 n=560 正确 5.9 [3-9] 做错动作 53.2 没听懂 40.9 {'学过的词': '6.8 (n=280)', '没学过的词': '5.0 (n=280)'}
+en2_noisy claude-haiku-5-5 sp:en_sp n=560 正确 61.8 [56-68] 做错动作 33.6 没听懂 4.6 {'学过的词': '62.5 (n=280)', '没学过的词': '61.1 (n=280)'}
+en2_noisy claude-sonnet-5-6 ph:en_ph n=560 正确 81.1 [76-85] 做错动作 16.1 没听懂 2.9 {'学过的词': '86.1 (n=280)', '没学过的词': '76.1 (n=280)'}
+en2_noisy claude-sonnet-5-6 py:cv1 n=560 正确 35.5 [30-41] 做错动作 51.4 没听懂 13.0 {'学过的词': '38.2 (n=280)', '没学过的词': '32.9 (n=280)'}
+en2_noisy claude-sonnet-5-6 sp:en_sp n=560 正确 75.9 [71-81] 做错动作 21.8 没听懂 2.3 {'学过的词': '76.8 (n=280)', '没学过的词': '75.0 (n=280)'}
+synp claude-haiku-5-5 ph:en_ph n=600 正确 90.3 [87-94] 做错动作 8.0 没听懂 1.7 {'entity': '90.2 (n=184)', 'mixed': '85.6 (n=160)', 'short': '93.4 (n=256)', '单字': '93.8 (n=16)', '纯中文': '92.0 (n=440)'}
+synp claude-haiku-5-5 py:cv1 n=600 正确 71.8 [64-80] 做错动作 15.5 没听懂 12.7 {'entity': '91.3 (n=184)', 'mixed': '26.9 (n=160)', 'short': '85.9 (n=256)', '单字': '62.5 (n=16)', '纯中文': '88.2 (n=440)'}
+synp claude-haiku-5-5 sp:en_sp n=600 正确 92.3 [89-95] 做错动作 6.5 没听懂 1.2 {'entity': '91.8 (n=184)', 'mixed': '89.4 (n=160)', 'short': '94.5 (n=256)', '单字': '93.8 (n=16)', '纯中文': '93.4 (n=440)'}
+synp claude-sonnet-5-6 ph:en_ph n=600 正确 96.0 [94-98] 做错动作 3.8 没听懂 0.2 {'entity': '94.0 (n=184)', 'mixed': '95.6 (n=160)', 'short': '97.7 (n=256)', '单字': '100.0 (n=16)', '纯中文': '96.1 (n=440)'}
+synp claude-sonnet-5-6 py:cv1 n=600 正确 84.0 [78-90] 做错动作 10.7 没听懂 5.3 {'entity': '95.7 (n=184)', 'mixed': '55.0 (n=160)', 'short': '93.8 (n=256)', '单字': '68.8 (n=16)', '纯中文': '94.5 (n=440)'}
+synp claude-sonnet-5-6 sp:en_sp n=600 正确 95.3 [92-98] 做错动作 4.3 没听懂 0.3 {'entity': '93.5 (n=184)', 'mixed': '96.2 (n=160)', 'short': '96.1 (n=256)', '单字': '93.8 (n=16)', '纯中文': '95.0 (n=440)'}
+synp_noisy claude-haiku-5-5 ph:en_ph n=600 正确 84.7 [81-88] 做错动作 10.8 没听懂 4.5 {'entity': '82.6 (n=184)', 'mixed': '74.4 (n=160)', 'short': '92.6 (n=256)', '单字': '100.0 (n=16)', '纯中文': '88.4 (n=440)'}
+synp_noisy claude-haiku-5-5 py:cv1 n=600 正确 63.0 [56-71] 做错动作 18.8 没听懂 18.2 {'entity': '79.3 (n=184)', 'mixed': '15.0 (n=160)', 'short': '81.2 (n=256)', '单字': '37.5 (n=16)', '纯中文': '80.5 (n=440)'}
+synp_noisy claude-haiku-5-5 sp:en_sp n=600 正确 84.0 [80-88] 做错动作 13.2 没听懂 2.8 {'entity': '81.5 (n=184)', 'mixed': '76.2 (n=160)', 'short': '90.6 (n=256)', '单字': '93.8 (n=16)', '纯中文': '86.8 (n=440)'}
+synp_noisy claude-sonnet-5-6 ph:en_ph n=600 正确 91.3 [88-94] 做错动作 6.5 没听懂 2.2 {'entity': '89.7 (n=184)', 'mixed': '86.9 (n=160)', 'short': '95.3 (n=256)', '单字': '100.0 (n=16)', '纯中文': '93.0 (n=440)'}
+synp_noisy claude-sonnet-5-6 py:cv1 n=600 正确 76.3 [70-83] 做错动作 15.3 没听懂 8.3 {'entity': '87.0 (n=184)', 'mixed': '43.1 (n=160)', 'short': '89.5 (n=256)', '单字': '50.0 (n=16)', '纯中文': '88.4 (n=440)'}
+synp_noisy claude-sonnet-5-6 sp:en_sp n=600 正确 92.2 [89-95] 做错动作 6.3 没听懂 1.5 {'entity': '91.3 (n=184)', 'mixed': '87.5 (n=160)', 'short': '95.7 (n=256)', '单字': '100.0 (n=16)', '纯中文': '93.9 (n=440)'}
+== 配对差
+en2 claude-haiku-5-5 ph:en_ph → py:cv1 全部 -57.5 [-64--51]
+en2 claude-haiku-5-5 ph:en_ph → py:cv1 学过的词 -59.6 [-69--50]
+en2 claude-haiku-5-5 ph:en_ph → py:cv1 没学过的词 -55.4 [-63--46]
+en2 claude-haiku-5-5 ph:en_ph → sp:en_sp 全部 +1.1 [-4-6]
+en2 claude-haiku-5-5 ph:en_ph → sp:en_sp 学过的词 +1.4 [-6-8]
+en2 claude-haiku-5-5 ph:en_ph → sp:en_sp 没学过的词 +0.7 [-6-7]
+en2 claude-haiku-5-5 py:cv1 → sp:en_sp 全部 +58.6 [52-65]
+en2 claude-haiku-5-5 py:cv1 → sp:en_sp 学过的词 +61.1 [50-70]
+en2 claude-haiku-5-5 py:cv1 → sp:en_sp 没学过的词 +56.1 [48-65]
+en2 claude-sonnet-5-6 ph:en_ph → py:cv1 全部 -37.5 [-44--30]
+en2 claude-sonnet-5-6 ph:en_ph → py:cv1 学过的词 -37.1 [-46--29]
+en2 claude-sonnet-5-6 ph:en_ph → py:cv1 没学过的词 -37.9 [-48--27]
+en2 claude-sonnet-5-6 ph:en_ph → sp:en_sp 全部 -2.7 [-6-1]
+en2 claude-sonnet-5-6 ph:en_ph → sp:en_sp 学过的词 -2.9 [-7-1]
+en2 claude-sonnet-5-6 ph:en_ph → sp:en_sp 没学过的词 -2.5 [-8-3]
+en2 claude-sonnet-5-6 py:cv1 → sp:en_sp 全部 +34.8 [28-41]
+en2 claude-sonnet-5-6 py:cv1 → sp:en_sp 学过的词 +34.3 [25-43]
+en2 claude-sonnet-5-6 py:cv1 → sp:en_sp 没学过的词 +35.4 [26-45]
+en2_noisy claude-haiku-5-5 ph:en_ph → py:cv1 全部 -53.2 [-59--47]
+en2_noisy claude-haiku-5-5 ph:en_ph → py:cv1 学过的词 -56.1 [-64--48]
+en2_noisy claude-haiku-5-5 ph:en_ph → py:cv1 没学过的词 -50.4 [-58--41]
+en2_noisy claude-haiku-5-5 ph:en_ph → sp:en_sp 全部 +2.7 [-3-8]
+en2_noisy claude-haiku-5-5 ph:en_ph → sp:en_sp 学过的词 -0.4 [-9-8]
+en2_noisy claude-haiku-5-5 ph:en_ph → sp:en_sp 没学过的词 +5.7 [-2-14]
+en2_noisy claude-haiku-5-5 py:cv1 → sp:en_sp 全部 +55.9 [50-62]
+en2_noisy claude-haiku-5-5 py:cv1 → sp:en_sp 学过的词 +55.7 [48-63]
+en2_noisy claude-haiku-5-5 py:cv1 → sp:en_sp 没学过的词 +56.1 [47-65]
+en2_noisy claude-sonnet-5-6 ph:en_ph → py:cv1 全部 -45.5 [-52--38]
+en2_noisy claude-sonnet-5-6 ph:en_ph → py:cv1 学过的词 -47.9 [-57--38]
+en2_noisy claude-sonnet-5-6 ph:en_ph → py:cv1 没学过的词 -43.2 [-52--33]
+en2_noisy claude-sonnet-5-6 ph:en_ph → sp:en_sp 全部 -5.2 [-9--1]
+en2_noisy claude-sonnet-5-6 ph:en_ph → sp:en_sp 学过的词 -9.3 [-15--4]
+en2_noisy claude-sonnet-5-6 ph:en_ph → sp:en_sp 没学过的词 -1.1 [-7-5]
+en2_noisy claude-sonnet-5-6 py:cv1 → sp:en_sp 全部 +40.4 [33-47]
+en2_noisy claude-sonnet-5-6 py:cv1 → sp:en_sp 学过的词 +38.6 [27-49]
+en2_noisy claude-sonnet-5-6 py:cv1 → sp:en_sp 没学过的词 +42.1 [34-51]
+synp claude-haiku-5-5 ph:en_ph → py:cv1 全部 -18.5 [-26--11]
+synp claude-haiku-5-5 ph:en_ph → py:cv1 entity +1.1 [-3-5]
+synp claude-haiku-5-5 ph:en_ph → py:cv1 mixed -58.8 [-72--44]
+synp claude-haiku-5-5 ph:en_ph → py:cv1 short -7.4 [-12--4]
+synp claude-haiku-5-5 ph:en_ph → sp:en_sp 全部 +2.0 [0-4]
+synp claude-haiku-5-5 ph:en_ph → sp:en_sp entity +1.6 [-1-4]
+synp claude-haiku-5-5 ph:en_ph → sp:en_sp mixed +3.8 [-2-12]
+synp claude-haiku-5-5 ph:en_ph → sp:en_sp short +1.2 [-1-3]
+synp claude-haiku-5-5 py:cv1 → sp:en_sp 全部 +20.5 [13-28]
+synp claude-haiku-5-5 py:cv1 → sp:en_sp entity +0.5 [-3-4]
+synp claude-haiku-5-5 py:cv1 → sp:en_sp mixed +62.5 [48-76]
+synp claude-haiku-5-5 py:cv1 → sp:en_sp short +8.6 [4-13]
+synp claude-sonnet-5-6 ph:en_ph → py:cv1 全部 -12.0 [-18--6]
+synp claude-sonnet-5-6 ph:en_ph → py:cv1 entity +1.6 [-3-6]
+synp claude-sonnet-5-6 ph:en_ph → py:cv1 mixed -40.6 [-54--27]
+synp claude-sonnet-5-6 ph:en_ph → py:cv1 short -3.9 [-9-0]
+synp claude-sonnet-5-6 ph:en_ph → sp:en_sp 全部 -0.7 [-3-1]
+synp claude-sonnet-5-6 ph:en_ph → sp:en_sp entity -0.5 [-6-4]
+synp claude-sonnet-5-6 ph:en_ph → sp:en_sp mixed +0.6 [-2-4]
+synp claude-sonnet-5-6 ph:en_ph → sp:en_sp short -1.6 [-4-0]
+synp claude-sonnet-5-6 py:cv1 → sp:en_sp 全部 +11.3 [6-17]
+synp claude-sonnet-5-6 py:cv1 → sp:en_sp entity -2.2 [-4--1]
+synp claude-sonnet-5-6 py:cv1 → sp:en_sp mixed +41.2 [28-56]
+synp claude-sonnet-5-6 py:cv1 → sp:en_sp short +2.3 [-1-6]
+synp_noisy claude-haiku-5-5 ph:en_ph → py:cv1 全部 -21.7 [-28--15]
+synp_noisy claude-haiku-5-5 ph:en_ph → py:cv1 entity -3.3 [-9-2]
+synp_noisy claude-haiku-5-5 ph:en_ph → py:cv1 mixed -59.4 [-71--48]
+synp_noisy claude-haiku-5-5 ph:en_ph → py:cv1 short -11.3 [-18--6]
+synp_noisy claude-haiku-5-5 ph:en_ph → sp:en_sp 全部 -0.7 [-4-2]
+synp_noisy claude-haiku-5-5 ph:en_ph → sp:en_sp entity -1.1 [-7-4]
+synp_noisy claude-haiku-5-5 ph:en_ph → sp:en_sp mixed +1.9 [-5-9]
+synp_noisy claude-haiku-5-5 ph:en_ph → sp:en_sp short -2.0 [-5-2]
+synp_noisy claude-haiku-5-5 py:cv1 → sp:en_sp 全部 +21.0 [13-28]
+synp_noisy claude-haiku-5-5 py:cv1 → sp:en_sp entity +2.2 [-5-9]
+synp_noisy claude-haiku-5-5 py:cv1 → sp:en_sp mixed +61.2 [51-72]
+synp_noisy claude-haiku-5-5 py:cv1 → sp:en_sp short +9.4 [4-16]
+synp_noisy claude-sonnet-5-6 ph:en_ph → py:cv1 全部 -15.0 [-21--9]
+synp_noisy claude-sonnet-5-6 ph:en_ph → py:cv1 entity -2.7 [-8-2]
+synp_noisy claude-sonnet-5-6 ph:en_ph → py:cv1 mixed -43.8 [-56--32]
+synp_noisy claude-sonnet-5-6 ph:en_ph → py:cv1 short -5.9 [-12--1]
+synp_noisy claude-sonnet-5-6 ph:en_ph → sp:en_sp 全部 +0.8 [-1-3]
+synp_noisy claude-sonnet-5-6 ph:en_ph → sp:en_sp entity +1.6 [-2-5]
+synp_noisy claude-sonnet-5-6 ph:en_ph → sp:en_sp mixed +0.6 [-4-5]
+synp_noisy claude-sonnet-5-6 ph:en_ph → sp:en_sp short +0.4 [-1-2]
+synp_noisy claude-sonnet-5-6 py:cv1 → sp:en_sp 全部 +15.8 [10-22]
+synp_noisy claude-sonnet-5-6 py:cv1 → sp:en_sp entity +4.3 [1-9]
+synp_noisy claude-sonnet-5-6 py:cv1 → sp:en_sp mixed +44.4 [31-59]
+synp_noisy claude-sonnet-5-6 py:cv1 → sp:en_sp short +6.2 [1-12]

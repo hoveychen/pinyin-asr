@@ -1,0 +1,311 @@
+{
+ "step": 40000,
+ "aishell1": {
+  "ser": 4.54,
+  "ci": [
+   3.65,
+   5.5
+  ],
+  "n": 7173,
+  "syl": 104706,
+  "spk": 20,
+  "sent_ok": 56.9,
+  "types": {
+   "替": 4.19,
+   "多": 0.17,
+   "漏": 0.18
+  },
+  "top": [
+   "替:zi>si 71",
+   "替:jing>jin 60",
+   "替:di>de 60",
+   "替:de>di 38",
+   "多:>yi 33",
+   "替:cheng>chang 29",
+   "替:yu>yi 29",
+   "替:ru>lu 28",
+   "替:xing>xin 23",
+   "替:jin>jing 21",
+   "替:tong>dong 20",
+   "替:cheng>chen 20",
+   "替:ji>ju 20",
+   "替:zhang>chang 18",
+   "替:ying>yin 17",
+   "替:zai>dai 16",
+   "替:yin>yi 16",
+   "替:pin>ping 16",
+   "替:nong>long 16",
+   "替:diao>tiao 16"
+  ],
+  "by": {},
+  "sec": 5
+ },
+ "thchs": {
+  "ser": 10.11,
+  "ci": [
+   9.04,
+   11.25
+  ],
+  "n": 2485,
+  "syl": 80789,
+  "spk": 10,
+  "sent_ok": 6.4,
+  "types": {
+   "替": 9.52,
+   "漏": 0.45,
+   "多": 0.14
+  },
+  "top": [
+   "替:ying>yin 117",
+   "替:yu>yi 99",
+   "替:jing>jin 99",
+   "替:sheng>shen 76",
+   "替:yin>ying 68",
+   "替:di>de 68",
+   "替:shen>sheng 56",
+   "替:yong>you 43",
+   "替:yin>yi 41",
+   "替:zhe>de 38",
+   "替:qing>qin 38",
+   "替:le>de 37",
+   "替:xin>xing 37",
+   "替:zhong>zong 36",
+   "替:pin>ping 35",
+   "替:qin>qing 34",
+   "替:ru>lu 33",
+   "替:yue>ye 32",
+   "替:zhang>chang 31",
+   "替:ye>yi 29"
+  ],
+  "by": {},
+  "sec": 3
+ },
+ "aishell1_noisy": {
+  "ser": 11.86,
+  "ci": [
+   9.77,
+   14.12
+  ],
+  "n": 7173,
+  "syl": 104706,
+  "spk": 20,
+  "sent_ok": 35.3,
+  "types": {
+   "替": 10.82,
+   "多": 0.46,
+   "漏": 0.58
+  },
+  "top": [
+   "替:zi>si 63",
+   "替:di>de 62",
+   "替:jing>jin 56",
+   "替:yu>yi 48",
+   "漏:yi> 44",
+   "多:>yi 44",
+   "多:>de 40",
+   "替:chi>shi 36",
+   "替:cheng>chang 35",
+   "替:de>di 33",
+   "替:xi>qi 30",
+   "替:yin>yi 29",
+   "替:xing>xin 29",
+   "替:jin>jing 28",
+   "替:ji>yi 28",
+   "替:yi>yu 28",
+   "替:le>de 28",
+   "替:li>yi 28",
+   "替:ji>jin 27",
+   "替:ji>di 27"
+  ],
+  "by": {
+   "10dB+": 9.99,
+   "15dB+": 7.56,
+   "5dB+": 13.79,
+   "DKITCHEN": 9.78,
+   "DLIVING": 10.96,
+   "NPARK": 13.57,
+   "OMEETING": 15.82,
+   "PCAFETER": 13.86,
+   "PRESTO": 19.92,
+   "PSTATION": 11.55,
+   "STRAFFIC": 9.42,
+   "TBUS": 7.25,
+   "TCAR": 6.18
+  },
+  "sec": 4
+ },
+ "thchs_noisy": {
+  "ser": 20.73,
+  "ci": [
+   18.51,
+   23.54
+  ],
+  "n": 2485,
+  "syl": 80789,
+  "spk": 10,
+  "sent_ok": 1.9,
+  "types": {
+   "替": 18.87,
+   "漏": 1.53,
+   "多": 0.33
+  },
+  "top": [
+   "替:yu>yi 115",
+   "替:ying>yin 95",
+   "替:jing>jin 88",
+   "替:yong>you 73",
+   "替:shen>sheng 72",
+   "替:yin>yi 71",
+   "替:sheng>shen 70",
+   "替:di>de 66",
+   "漏:de> 61",
+   "替:yun>yu 59",
+   "替:yin>ying 56",
+   "替:jin>ji 55",
+   "替:zhe>de 54",
+   "漏:yi> 51",
+   "替:le>de 50",
+   "替:xi>qi 46",
+   "替:nao>dao 40",
+   "替:zhong>zong 39",
+   "漏:wu> 39",
+   "替:xin>xing 38"
+  ],
+  "by": {
+   "10dB+": 18.94,
+   "15dB+": 20.15,
+   "5dB+": 22.62,
+   "DKITCHEN": 19.14,
+   "DLIVING": 17.49,
+   "NPARK": 23.26,
+   "OMEETING": 24.56,
+   "PCAFETER": 25.72,
+   "PRESTO": 31.82,
+   "PSTATION": 20.22,
+   "STRAFFIC": 18.73,
+   "TBUS": 15.06,
+   "TCAR": 12.94
+  },
+  "sec": 4
+ },
+ "a3new": {
+  "ser": 4.08,
+  "ci": [
+   3.29,
+   5.02
+  ],
+  "n": 13692,
+  "syl": 152615,
+  "spk": 44,
+  "sent_ok": 67.6,
+  "types": {
+   "替": 3.87,
+   "漏": 0.15,
+   "多": 0.07
+  },
+  "top": [
+   "替:si>shi 81",
+   "替:shi>si 70",
+   "漏:yi> 67",
+   "替:e>er 54",
+   "替:xing>xin 54",
+   "替:jing>jin 52",
+   "替:jin>jing 47",
+   "替:zhi>zi 41",
+   "替:shen>sen 33",
+   "替:ni>li 30",
+   "替:zi>zhi 29",
+   "替:er>e 29",
+   "多:>er 25",
+   "替:xin>xing 25",
+   "替:yu>yi 25",
+   "替:qin>qing 24",
+   "替:de>le 24",
+   "替:sen>shen 23",
+   "替:yin>ying 23",
+   "替:le>de 22"
+  ],
+  "by": {},
+  "sec": 8
+ },
+ "cv_new": {
+  "ser": 9.17,
+  "ci": [
+   8.61,
+   9.77
+  ],
+  "n": 2593,
+  "syl": 46886,
+  "spk": 1566,
+  "sent_ok": 36.2,
+  "types": {
+   "漏": 1.11,
+   "替": 7.68,
+   "多": 0.38
+  },
+  "top": [
+   "漏:yi> 30",
+   "漏:de> 30",
+   "替:shi>si 24",
+   "替:jing>jin 22",
+   "替:jin>jing 20",
+   "替:xing>xin 20",
+   "替:ying>yin 20",
+   "替:xin>xing 18",
+   "替:yin>ying 18",
+   "替:si>shi 18",
+   "替:qin>qing 17",
+   "替:di>de 15",
+   "漏:yu> 14",
+   "漏:shi> 14",
+   "替:sheng>shen 14",
+   "多:>de 14",
+   "替:chen>cheng 14",
+   "替:min>ming 13",
+   "替:shen>sheng 13",
+   "替:zhi>zi 13"
+  ],
+  "by": {},
+  "sec": 3
+ },
+ "cv_short": {
+  "ser": 10.82,
+  "ci": [
+   9.93,
+   11.76
+  ],
+  "n": 1737,
+  "syl": 9162,
+  "spk": 1307,
+  "sent_ok": 62.9,
+  "types": {
+   "漏": 0.62,
+   "替": 9.47,
+   "多": 0.72
+  },
+  "top": [
+   "替:jing>jin 10",
+   "替:xin>xing 9",
+   "替:jin>jing 7",
+   "替:zheng>zhen 6",
+   "替:min>ming 5",
+   "替:lin>ling 4",
+   "替:ren>yuan 4",
+   "替:ci>si 4",
+   "替:qian>qing 4",
+   "替:shi>si 4",
+   "漏:wu> 3",
+   "漏:fu> 3",
+   "多:>ye 3",
+   "漏:shi> 3",
+   "替:qi>ji 3",
+   "替:shi>yi 3",
+   "替:chi>shi 3",
+   "替:zong>zhong 3",
+   "替:deng>dong 3",
+   "替:mu>mo 3"
+  ],
+  "by": {},
+  "sec": 1
+ }
+}
