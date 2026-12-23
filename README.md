@@ -60,4 +60,4 @@ bash go.sh myrun aishell1,aishell3 60000   # 训练 + 评测, 需要一张 24 GB
 - 真人语音：AISHELL-1、AISHELL-3、Common Voice 中文 25.0；测试另用 THCHS-30。噪声：MUSAN、DEMAND、RIRS_NOISES。本仓库不含任何录音，请按各自许可自行下载。
 - 合成语音用 OmniVoice，其权重是非商用许可。已有的两版没有用它训练；之后用它训练出的权重会按**非商用**发布。
 - 英文读音主要来自 CMU Pronouncing Dictionary，词典外的由 LLM 标注。
-- 本仓库的许可证待定。
+- 本仓库的代码用 [MIT 许可](LICENSE)；它不覆盖模型权重和第三方数据。
